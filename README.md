@@ -25,6 +25,7 @@ gate, with a status code you choose, rather than surfaced as a backend error.
 - Reports up to `max_errors` failing instance paths in the deny message and
   appends a truncation marker beyond that, so a pathological payload cannot
   inflate the error response.
+- Shows the failed rule to the caller. Do not put a secret into the schema.
 - Suppresses all schema detail when `deny_message` is set, for contracts whose
   shape is itself sensitive.
 - Allows unconditionally post-dispatch — this is a contract gate on the way in,
